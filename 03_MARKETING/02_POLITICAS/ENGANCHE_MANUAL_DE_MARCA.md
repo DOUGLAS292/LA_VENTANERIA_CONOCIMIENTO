@@ -1,8 +1,8 @@
 ```
 Nombre del documento: Manual de Marca — Enganche
 Código: LV-MKT-ENG-001
-Versión: 1.0 (borrador para aprobación)
-Fecha: 2026-11-28
+Versión: 2.0 (borrador para aprobación)
+Fecha: 2026-12-04
 Responsable: Dirección General (Douglas Castillo)
 Revisor: —
 Aprobador: Dirección General
@@ -47,11 +47,36 @@ Reglas: el azul `#04253A` y el naranja son los dos colores protagonistas; el nar
 ### Componentes
 Paneles blancos con sombra suave y radio de 14 px; botón primario naranja, botón de línea para acciones secundarias; chips técnicos para etiquetas.
 
-### Ícono y app
-Ícono en `public/icons/` (192 y 512 px), fondo azul `#04253A`. La app se instala como PWA con el nombre "Enganche".
+### Logo
+- **Símbolo principal:** ventana de aluminio y vidrio con sol ámbar sobre azul `#04253A` (ícono de la app, `icon-1024.png`; en la app `public/icons/` 192 y 512 px).
+- **Versión fotográfica para redes:** ventana de aluminio realista con sol, solo para foto de perfil y piezas grandes.
+- **Logo horizontal:** símbolo + "ENGANCHE.APP" en Unbounded ExtraBold, ".APP" siempre en naranja, frase "CONECTA CON TU PRÓXIMO TRABAJO" en IBM Plex Mono. Versión principal sobre azul; alterna sobre blanco.
+- **Área de protección:** espacio libre igual a la altura del sol del símbolo (X) alrededor del logo.
+- **Tamaño mínimo:** símbolo 48 px en pantalla / 12 mm impreso; logo horizontal 160 px / 40 mm de ancho; marca de agua en video 6 % del ancho, esquina fija, opacidad 70 %.
+- **Usos incorrectos:** estirar o aplastar, girar, cambiar colores, naranja sobre ámbar o fondos sin contraste, sobre fotos cargadas o con transparencia, escribir el nombre con otra letra, mezclar con La Ventanería u otras marcas, agregar bordes o sombras duras.
 
-### Personaje
-**Luci** es la modelo oficial de Enganche en piezas de marketing y videos. Se usa solo en material aprobado por Dirección.
+### Personajes
+**Luci** es la modelo oficial y la cara principal de Enganche (avatar oficial 001). Reglas: mismo rostro, peinado (cabello largo liso) y tono de piel en todas las piezas; vestuario formal (blazer azul `#04253A` y camisa blanca) para clientes y empresas; vestuario de equipo (polo azul marino con el logo) para maestros y talleres; habla de tú, sonríe, mira a cámara. Solo se publica en material aprobado por Dirección.
+**Mariana** es modelo de apoyo (polo de equipo, escenas de oficina y soporte). Uso pendiente de aprobación; no reemplaza a Luci.
+
+### Fotografía
+- Sí: maestros reales con dotación y herramientas, ventanería, fachadas, divisiones de baño, perfilería; luz de día o atardecer cálido; personas de la región. Imagen de referencia: cliente y maestro dándose la mano frente a una fachada vidriada (portada).
+- No: fotos de banco genéricas o de otros países, obras mal hechas o sin seguridad (sin arnés en altura), logos de marcas de perfilería sin permiso.
+
+### Aplicaciones
+| Pieza | Medida | Qué usar |
+|---|---|---|
+| Ícono de la app (Android y PWA) | 512×512 / 192×192 | Símbolo principal |
+| Foto de perfil en redes | 1080×1080 | Símbolo o versión redes |
+| Portada de Facebook | 1640×624 | Portada oficial |
+| Portada de Google Business | 1080×608 | Foto de obra + logo |
+| Reels, TikTok, historias | 1080×1920 (9:16) | Luci + marca de agua; logo animado al cierre |
+| Publicación de feed | 1080×1350 (4:5) | Foto real + titular Unbounded |
+| Uniforme | Polo azul marino | Símbolo + ENGANCHE.APP en el pecho |
+
+Video: música a volumen constante sin bajones entre clips; logo pequeño en una esquina todo el video; cierre con logo y frase 1 a 2 segundos.
+
+La app se instala como PWA con el nombre "Enganche". Versión diagramada con imágenes: `ENGANCHE_MANUAL_DE_MARCA_PRESENTACION/Manual_de_Marca_Enganche_v2.pdf`.
 
 ## 3. Voz y tono
 
@@ -63,10 +88,11 @@ Paneles blancos con sombra suave y radio de 14 px; botón primario naranja, bot�
 
 ## 4. Mensajes clave
 
-1. "Publica tu trabajo y recibe postulaciones de maestros cerca de ti."
-2. "Producción e instalación de aluminio y vidrio, con valores de referencia justos."
-3. "Aquí se cuida el gremio: pago digno y ofertas reales."
-4. Urgente: destaca una oferta para recibir postulaciones más rápido (promoción de lanzamiento hasta el 2026-12-22).
+1. "Conecta con tu próximo trabajo." (frase de marca)
+2. "Publica tu trabajo y recibe postulaciones de maestros cerca de ti."
+3. "Producción e instalación de aluminio y vidrio, con valores de referencia justos."
+4. "Aquí se cuida el gremio: pago digno y ofertas reales."
+5. Urgente: destaca una oferta para recibir postulaciones más rápido (promoción de lanzamiento hasta el 2026-12-22).
 
 ## 5. Usos correctos e incorrectos
 
@@ -90,3 +116,8 @@ Paneles blancos con sombra suave y radio de 14 px; botón primario naranja, bot�
 ## 7. Control
 
 Cualquier cambio de nombre, paleta, tipografía o personaje requiere aprobación de Dirección General y actualiza este documento y su versión.
+
+| Versión | Fecha | Cambio |
+|---|---|---|
+| 1.0 | 2026-11-28 | Primer borrador en texto |
+| 2.0 | 2026-12-04 | Logo, área de protección, usos incorrectos, personajes, fotografía y aplicaciones; versión PDF con imágenes |
