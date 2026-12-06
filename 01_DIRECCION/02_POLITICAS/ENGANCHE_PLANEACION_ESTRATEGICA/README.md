@@ -1,17 +1,17 @@
 ```
 Nombre del documento: Planeación estratégica de Enganche — índice
 Código: LV-DIR-ENG-000
-Versión: 1.0 (borrador para aprobación)
+Versión: 1.0 (aprobado el 2026-12-06)
 Fecha: 2026-11-28
 Responsable: Dirección General (Douglas Castillo)
 Revisor: —
 Aprobador: Dirección General
-Estado: Borrador
+Estado: Aprobado
 ```
 
 # Planeación estratégica — Enganche
 
-Carpeta de la planeación estratégica de Enganche, el mercado de producción e instalación de aluminio y vidrio. Todo está en **borrador** hasta la aprobación de Dirección General. Donde falta un dato real aparece entre corchetes `[__]`; no se inventan cifras.
+Carpeta de la planeación estratégica de Enganche, el mercado de producción e instalación de aluminio y vidrio. Aprobado por Dirección General el 6-dic-2026; los datos pendientes (metas, fechas, nombre de marca) siguen marcados. Donde falta un dato real aparece entre corchetes `[__]`; no se inventan cifras.
 
 | Archivo | Código | Contenido |
 |---|---|---|

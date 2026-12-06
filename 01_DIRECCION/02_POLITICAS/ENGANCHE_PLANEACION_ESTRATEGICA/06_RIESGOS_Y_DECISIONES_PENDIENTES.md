@@ -1,12 +1,12 @@
 ```
 Nombre del documento: Riesgos y decisiones pendientes de Enganche
 Código: LV-DIR-ENG-006
-Versión: 1.0 (borrador para aprobación)
+Versión: 1.0 (aprobado el 2026-12-06)
 Fecha: 2026-11-28
 Responsable: Dirección General (Douglas Castillo)
 Revisor: —
 Aprobador: Dirección General
-Estado: Borrador
+Estado: Aprobado
 ```
 
 # Riesgos y decisiones pendientes

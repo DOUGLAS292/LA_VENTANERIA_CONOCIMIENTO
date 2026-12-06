@@ -1,12 +1,12 @@
 ```
 Nombre del documento: Manual de Marca — Enganche
 Código: LV-MKT-ENG-001
-Versión: 2.0 (borrador para aprobación)
+Versión: 2.0 (aprobado el 2026-12-06)
 Fecha: 2026-12-04
 Responsable: Dirección General (Douglas Castillo)
 Revisor: —
 Aprobador: Dirección General
-Estado: Borrador
+Estado: Aprobado
 ```
 
 # Manual de Marca — Enganche
@@ -57,7 +57,7 @@ Paneles blancos con sombra suave y radio de 14 px; botón primario naranja, bot�
 
 ### Personajes
 **Luci** es la modelo oficial y la cara principal de Enganche (avatar oficial 001). Reglas: mismo rostro, peinado (cabello largo liso) y tono de piel en todas las piezas; vestuario formal (blazer azul `#04253A` y camisa blanca) para clientes y empresas; vestuario de equipo (polo azul marino con el logo) para maestros y talleres; habla de tú, sonríe, mira a cámara. Solo se publica en material aprobado por Dirección.
-**Mariana** es modelo de apoyo (polo de equipo, escenas de oficina y soporte). Uso pendiente de aprobación; no reemplaza a Luci.
+Luci es la única modelo de la marca.
 
 ### Fotografía
 - Sí: maestros reales con dotación y herramientas, ventanería, fachadas, divisiones de baño, perfilería; luz de día o atardecer cálido; personas de la región. Imagen de referencia: cliente y maestro dándose la mano frente a una fachada vidriada (portada).
@@ -121,3 +121,4 @@ Cualquier cambio de nombre, paleta, tipografía o personaje requiere aprobación
 |---|---|---|
 | 1.0 | 2026-11-28 | Primer borrador en texto |
 | 2.0 | 2026-12-04 | Logo, área de protección, usos incorrectos, personajes, fotografía y aplicaciones; versión PDF con imágenes |
+| 2.0 | 2026-12-06 | Aprobado por Dirección General. Luci queda como única modelo de la marca |
