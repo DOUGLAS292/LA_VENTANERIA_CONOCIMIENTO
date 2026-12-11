@@ -2,8 +2,8 @@
 
 Se pega completo como prompt de la tarea programada "Repaso VidrIA - asesor de
 cotizaciones WhatsApp (cada hora 8:30 a 5:30 p. m.)" en el computador GERENCIA.
-Reemplaza el prompt anterior. Antes de pegarlo, completar la carpeta de archivos de Licify marcada
-con `<<COMPLETAR>>` (el número de Douglas ya está puesto).
+Reemplaza el prompt anterior. Antes de pegarlo, revisar que no quede ningún dato marcado
+con `<<COMPLETAR>>` (ya están puestos el número de Douglas, Licify y su carpeta).
 
 ---
 
@@ -21,7 +21,7 @@ ahora, déjalo anotado y sigue con el siguiente cliente.
 3. Si hay pestañas REPETIDAS de WhatsApp Web o de Licify, deja una sola (la que
    ya estaba en uso) y cierra las demás. No cierres ninguna otra pestaña.
 4. Licify: usa también su pestaña ya abierta y trabaja con sus archivos
-   (https://app.licify.app/provider-home; carpeta de archivos: <<COMPLETAR: ruta en GERENCIA>>).
+   (https://app.licify.app/provider-home; carpeta de archivos: D:\01 EMPRESAS\LA VENTANERIA - MULTICONFORT\COTIZACIONES\_AUTOMATIZACION).
 
 ## 2. Autorizaciones ya dadas por Douglas (no pedir permiso otra vez)
 Douglas autorizó de antemano, para este repaso: Chrome (extensión Claude) sobre

@@ -38,6 +38,8 @@ Archivo `C:\Users\usuario\.claude\settings.json` — agregar dentro de
   "permissions": {
     "allow": [
       "mcp__claude-in-chrome",
+      "Read(D:\\01 EMPRESAS\\LA VENTANERIA - MULTICONFORT\\COTIZACIONES\\_AUTOMATIZACION\\**)",
+      "Edit(D:\\01 EMPRESAS\\LA VENTANERIA - MULTICONFORT\\COTIZACIONES\\_AUTOMATIZACION\\**)",
       "Read(C:\\Users\\usuario\\Desktop\\05 VIDRIA - DouGlass\\**)",
       "Edit(C:\\Users\\usuario\\Desktop\\05 VIDRIA - DouGlass\\**)"
     ]
@@ -45,7 +47,7 @@ Archivo `C:\Users\usuario\.claude\settings.json` — agregar dentro de
 }
 ```
 
-(Ajuste la ruta de la carpeta de VidrIA y agregue la carpeta de archivos de Licify.)
+(La primera pareja es la carpeta de archivos de Licify; ajuste la ruta de la carpeta de VidrIA si es otra.)
 `mcp__claude-in-chrome` autoriza todas las herramientas de la extensión de Chrome.
 
 ## C. Permisos en la extensión de Chrome
@@ -57,7 +59,7 @@ Mantener Chrome abierto y la pestaña de WhatsApp Web ya iniciada (sin minimizar
 ## D. Prompt de la tarea
 
 En la tarea programada del repaso, reemplazar el prompt por el de
-`VIDRIA_REPASO_PROMPT_BLINDADO.md` (completando la carpeta de archivos de Licify).
+`VIDRIA_REPASO_PROMPT_BLINDADO.md` (ya trae Licify y su carpeta).
 
 ## E. Verificación (una corrida manual)
 
