@@ -119,6 +119,13 @@ textarea{min-height:110px;resize:vertical}
 .lb.on{display:flex}.lb img{max-width:100%;max-height:90vh;border-radius:8px}
 @media (max-width:900px){.proj{grid-template-columns:1fr}}
 @media (max-width:560px){.ba{grid-template-columns:1fr}}
+.masonry{columns:3;column-gap:14px}
+.ph.m{break-inside:avoid;margin-bottom:14px}
+.ph.m img{aspect-ratio:auto;height:auto}
+.vids{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+.vids .phone{margin:0;width:260px}
+@media (max-width:900px){.masonry{columns:2}}
+@media (max-width:480px){.masonry{columns:1}}
 footer{background:#021a29;color:#a9bfcc;padding:40px 0 24px;font-size:.9rem}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer a{text-decoration:none}footer a:hover{color:#fff}
@@ -191,7 +198,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 
 <section id="proyectos" class="bg-gris">
  <div class="wrap">
-  <div class="sec-title"><div class="kicker">Proyectos</div><h2>Obras reales, resultados que se ven</h2><p>Así trabajamos: del vano en obra gris a la vivienda terminada, con ventanería en aluminio y baranda en vidrio.</p></div>
+  <div class="sec-title"><div class="kicker">Proyectos</div><h2>Obras reales, resultados que se ven</h2><p>Registro fotográfico de nuestras obras: del vano en obra gris a la vivienda terminada, con ventanería en aluminio y vidrio.</p></div>
   <div class="proj">
    <div>
     <div class="ba">
@@ -210,6 +217,13 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
     <p class="vcap">Video del proyecto: empezamos aquí… así quedó.</p>
    </div>
   </div>
+  <div class="sec-title" style="margin-top:64px"><h2 style="font-size:1.5rem">Más obras en Cali y el Valle</h2></div>
+  <div class="masonry"><div class="ph m" data-full="/img/obras/fachada-vidrio-aluminio-residencial.webp"><img src="/img/obras/fachada-vidrio-aluminio-residencial.webp" loading="lazy" decoding="async" alt="Residencia con fachada en vidrio y aluminio"></div><div class="ph m" data-full="/img/obras/interior-ventanal-piscina.webp"><img src="/img/obras/interior-ventanal-piscina.webp" loading="lazy" decoding="async" alt="Ventanal interior con vista a la piscina y baranda metálica"></div><div class="ph m" data-full="/img/obras/esquina-vidrio-cuadriculado.webp"><img src="/img/obras/esquina-vidrio-cuadriculado.webp" loading="lazy" decoding="async" alt="Esquina vidriada con retícula en aluminio negro"></div><div class="ph m" data-full="/img/obras/casa-moderna-puertas-corredizas.webp"><img src="/img/obras/casa-moderna-puertas-corredizas.webp" loading="lazy" decoding="async" alt="Casa moderna con puertas corredizas hacia la terraza"></div><div class="ph m" data-full="/img/obras/doble-altura-ventanal.webp"><img src="/img/obras/doble-altura-ventanal.webp" loading="lazy" decoding="async" alt="Ventanal en doble altura con aluminio negro"></div><div class="ph m" data-full="/img/obras/puertas-corredizas-gran-formato.webp"><img src="/img/obras/puertas-corredizas-gran-formato.webp" loading="lazy" decoding="async" alt="Puertas corredizas de gran formato"></div><div class="ph m" data-full="/img/obras/residencia-fachada-oscura.webp"><img src="/img/obras/residencia-fachada-oscura.webp" loading="lazy" decoding="async" alt="Residencia con ventanería en aluminio y paneles"></div><div class="ph m" data-full="/img/obras/fachada-doble-altura.webp"><img src="/img/obras/fachada-doble-altura.webp" loading="lazy" decoding="async" alt="Fachada en doble altura con ventanería en aluminio"></div><div class="ph m" data-full="/img/obras/instalacion-ventana-proyectante.webp"><img src="/img/obras/instalacion-ventana-proyectante.webp" loading="lazy" decoding="async" alt="Instalación de ventana proyectante en obra"></div><div class="ph m" data-full="/img/obras/baranda-vidrio-escalera.webp"><img src="/img/obras/baranda-vidrio-escalera.webp" loading="lazy" decoding="async" alt="Baranda en vidrio para escalera interior"></div><div class="ph m" data-full="/img/obras/edificio-balcones-vidrio.webp"><img src="/img/obras/edificio-balcones-vidrio.webp" loading="lazy" decoding="async" alt="Edificio con balcones y barandas en vidrio"></div><div class="ph m" data-full="/img/obras/residencia-atardecer.webp"><img src="/img/obras/residencia-atardecer.webp" loading="lazy" decoding="async" alt="Residencia contemporánea en aluminio y vidrio"></div></div>
+  <div class="vids">
+   <div class="phone"><video muted loop playsinline controls preload="none" poster="/video/poster-puerta-plegable-vidrio.webp" class="lazyv"><source src="/video/puerta-plegable-vidrio.mp4" type="video/mp4"></video></div>
+   <div class="phone"><video muted loop playsinline controls preload="none" poster="/video/poster-ventana-arco-aluminio.webp" class="lazyv"><source src="/video/ventana-arco-aluminio.mp4" type="video/mp4"></video></div>
+  </div>
+  <p class="vcap">Puerta plegable en vidrio y ventana en arco, registradas en obra.</p>
  </div>
 </section>
 
@@ -313,7 +327,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 document.getElementById('y').textContent=new Date().getFullYear();
 document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
 document.querySelectorAll('.ph').forEach(p=>p.addEventListener('click',()=>{const lb=document.getElementById('lb');lb.querySelector('img').src=p.dataset.full;lb.querySelector('img').alt=p.querySelector('img').alt;lb.classList.add('on')}));
-(function(){var v=document.getElementById('vid');if(!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){v.play().catch(function(){})}else{v.pause()}})},{threshold:.5}).observe(v)})();
+(function(){var v=document.getElementById('vid');document.querySelectorAll('.lazyv').forEach(function(x){if('IntersectionObserver' in window)new IntersectionObserver(function(e){e.forEach(function(y){y.isIntersecting?x.play().catch(function(){}):x.pause()})},{threshold:.5}).observe(x)});if(!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){v.play().catch(function(){})}else{v.pause()}})},{threshold:.5}).observe(v)})();
 function enviar(e,canal){
  e.preventDefault();
  var f=document.getElementById('f');

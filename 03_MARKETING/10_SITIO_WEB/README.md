@@ -31,6 +31,12 @@ Reemplaza el WordPress del hosting Latinoamérica Hosting (tema Windazo, WordPre
 - Descartadas: fotos de Producción y Bodega (eran una cotización de un proveedor y un documento de identidad, con datos personales).
 - No se pudieron leer: las fotos y catálogos de `Archivo historico/…/MARKETING TU VENTANA` (catálogos 2023, Bosque Encantado Palmira 2019). Windows reporta tamaños imposibles (~26 GB cada una), como si fueran archivos de la nube sin descargar o dañados. Los catálogos PDF también están en el Drive del catálogo (cuenta infolaventaneria).
 
+## Fuente oficial de material (instrucción de Douglas, 2026-12-10)
+Todo contenido del sitio sale de `D:\01 EMPRESAS\LA VENTANERIA - MULTICONFORT\COMERCIAL, MARKETING Y MERCADEO`.
+- `REGISTRO FOTOGRÁFICO DE OBRAS/obras LA VENTANERIA`: ~1.700 fotos y ~230 videos (2019 a 2026). Se revisaron 96 fotos repartidas por todo el periodo y 6 videos; se publicaron 12 fotos y 2 clips cortos (sin audio, 0,6 MB cada uno).
+- Criterio: obra terminada o claramente avanzada, buena luz, sin placas de vehículos ni datos de clientes. Se descartaron fotos de herramientas, material en bodega, camiones, selfies y planos de detalle.
+- Sin revisar todavía: carpetas `01_COMERCIAL`, `02_MARKETING` (catálogos, videos institucionales, marca) y `03_MERCADEO`, y la carpeta `obras varias LV Y TV` (mezcla con la marca anterior Tu Ventana).
+
 ## Pendiente de confirmar con Douglas
 - Si el PBX 602 3744988 y el horario siguen vigentes.
 - Fotos reales de obras propias (el sitio viejo no tenía galería de proyectos) y referencias de constructoras que se puedan publicar.
