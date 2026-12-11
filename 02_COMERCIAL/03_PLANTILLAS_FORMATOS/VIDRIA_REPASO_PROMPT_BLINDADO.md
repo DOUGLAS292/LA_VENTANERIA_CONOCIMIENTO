@@ -16,7 +16,7 @@ ahora, déjalo anotado y sigue con el siguiente cliente.
 1. Lista primero las pestañas abiertas del grupo de Chrome.
 2. Usa la pestaña de WhatsApp Web que YA está abierta (web.whatsapp.com).
    Nunca abras una pestaña nueva de WhatsApp. Si no hay ninguna abierta,
-   anótalo en la Bandeja como "WhatsApp Web cerrado" y avisa a Douglas (punto 5);
+   anótalo en la Bandeja como "WhatsApp Web cerrado" y avisa a Douglas (punto 4);
    no abras otra para "probar".
 3. Si hay pestañas REPETIDAS de WhatsApp Web o de Licify, deja una sola (la que
    ya estaba en uso) y cierra las demás. No cierres ninguna otra pestaña.
