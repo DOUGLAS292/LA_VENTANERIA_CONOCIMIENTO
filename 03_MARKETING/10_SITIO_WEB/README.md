@@ -53,3 +53,6 @@ Todo contenido del sitio sale de `D:\01 EMPRESAS\LA VENTANERIA - MULTICONFORT\CO
 - Landing para campañas: `/ventanas-aluminio-vidrio-cali` (base: landing-la-ventaneria.zip). Titular "Ventanas y fachadas en aluminio y vidrio en Cali", selector que abre WhatsApp con mensaje armado, galería de obras, noindex.
 - Etiquetas: variables GA4_ID, ADS_ID, ADS_LABEL_WA, ADS_LABEL_TEL al inicio del HTML de la landing (vacías = no carga nada). Eventos: generate_lead (WhatsApp), click_to_call, view_catalog, scroll_50.
 - WhatsApp oficial: +57 315 354 3454 en todo el sitio.
+
+## Propuesta de rediseño v3 (2026-12-11, pendiente de aprobación de Douglas)
+- Ruta oculta `/propuesta` (noindex, sin enlace desde el sitio): hero cinematográfico, tipografía Outfit ligera/negrita, logo oficial transparente "Logo sin fondo.png" (versión blanca derivada para fondos oscuros), dibujo técnico animado, sistemas en lista editorial, mosaico de obras. No reemplaza el sitio actual hasta que Douglas apruebe.
