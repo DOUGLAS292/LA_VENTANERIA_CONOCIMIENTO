@@ -42,3 +42,8 @@ Todo contenido del sitio sale de `D:\01 EMPRESAS\LA VENTANERIA - MULTICONFORT\CO
 - Fotos reales de obras propias (el sitio viejo no tenía galería de proyectos) y referencias de constructoras que se puedan publicar.
 - Si se quiere un envío de formulario a correo sin abrir WhatsApp (requiere servicio de correo, p. ej. Resend).
 - Fecha de cambio de DNS.
+
+## Actualización: material oficial (2026-12-11)
+- Video institucional (LaVentaneria-Video-Corporativo.mp4, 02_MARKETING/03_VIDEOS) en sección "Conózcanos"; el uniforme naranja muestra el logo actual LaVentanería.
+- Catálogo: Portafolio corporativo 2026 (PDF) enlazado desde menú, hero y pie; reemplaza el enlace a la carpeta de Drive.
+- Auditoría de marca anterior: se retiró la foto con parche ilegible en el uniforme; PDF, video y fotos revisados sin marca anterior visible.
