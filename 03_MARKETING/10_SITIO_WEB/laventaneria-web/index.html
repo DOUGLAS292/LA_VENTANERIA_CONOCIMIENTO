@@ -103,6 +103,22 @@ textarea{min-height:110px;resize:vertical}
 .rev b{color:var(--azul);font-size:.9rem}
 .badge{display:inline-block;background:var(--azul);color:#fff;border-radius:30px;padding:8px 18px;font-weight:600;font-size:.9rem;margin-top:14px}
 .social{display:flex;gap:14px;margin-top:10px}.social a{opacity:.85}
+.proj{display:grid;grid-template-columns:1.6fr 1fr;gap:22px;align-items:start}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ph{position:relative;border-radius:10px;overflow:hidden;background:var(--gris2);cursor:zoom-in}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:1080/616;transition:transform .4s}
+.ph:hover img{transform:scale(1.04)}
+.ph span{position:absolute;left:10px;top:10px;background:rgba(4,37,58,.85);color:#fff;font-size:.78rem;font-weight:700;padding:4px 10px;border-radius:20px;letter-spacing:.5px}
+.ph span.ok{background:var(--naranja)}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.proj-txt{margin-top:18px}.proj-txt h3{color:var(--azul);font-size:1.25rem}.proj-txt p{color:#555;margin-top:6px}
+.phone{max-width:300px;margin:0 auto;border-radius:28px;overflow:hidden;border:8px solid var(--azul);box-shadow:0 20px 40px rgba(4,37,58,.25);background:#000}
+.phone video{width:100%;display:block;aspect-ratio:9/16;object-fit:cover}
+.vcap{text-align:center;font-size:.88rem;color:#555;margin-top:12px}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:100;padding:20px;cursor:zoom-out}
+.lb.on{display:flex}.lb img{max-width:100%;max-height:90vh;border-radius:8px}
+@media (max-width:900px){.proj{grid-template-columns:1fr}}
+@media (max-width:560px){.ba{grid-template-columns:1fr}}
 footer{background:#021a29;color:#a9bfcc;padding:40px 0 24px;font-size:.9rem}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer a{text-decoration:none}footer a:hover{color:#fff}
@@ -131,6 +147,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   </a>
   <nav id="nav"><ul>
    <li><a href="#soluciones">Soluciones</a></li>
+   <li><a href="#proyectos">Proyectos</a></li>
    <li><a href="#multiconfort">Multiconfort</a></li>
    <li><a href="#proceso">Cómo trabajamos</a></li>
    <li><a href="#opiniones">Opiniones</a></li>
@@ -168,6 +185,30 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21V3h18v18"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div><h3>Fachadas y sistemas vidriados</h3><p>Fachadas en aluminio y vidrio para edificios y locales, con verificación de anclajes, interfaces y tolerancias.</p></div>
    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h16M4 9h16M4 14h16M4 19h16"/></svg></div><h3>Quiebrasoles y control solar</h3><p>Soluciones para controlar el sol y el calor sobre fachadas y ventanas sin perder iluminación natural.</p></div>
    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/></svg></div><h3>Vidrio de seguridad</h3><p>Vidrio templado y laminado según el uso y el riesgo de cada vano, verificado en su desempeño y seguridad.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="proyectos" class="bg-gris">
+ <div class="wrap">
+  <div class="sec-title"><div class="kicker">Proyectos</div><h2>Obras reales, resultados que se ven</h2><p>Así trabajamos: del vano en obra gris a la vivienda terminada, con ventanería en aluminio y baranda en vidrio.</p></div>
+  <div class="proj">
+   <div>
+    <div class="ba">
+     <div class="ph" data-full="/img/obras/casa-campestre-antes.webp"><span>ANTES</span><img src="/img/obras/casa-campestre-antes.webp" width="1080" height="616" loading="lazy" alt="Casa campestre en obra gris antes de instalar la ventanería"></div>
+     <div class="ph" data-full="/img/obras/casa-campestre-terminada.webp"><span class="ok">DESPUÉS</span><img src="/img/obras/casa-campestre-terminada.webp" width="1080" height="616" loading="lazy" alt="Casa campestre terminada con ventanería en aluminio y baranda en vidrio"></div>
+    </div>
+    <div class="thumbs">
+     <div class="ph" data-full="/img/obras/casa-campestre-ventaneria-interior.webp"><img src="/img/obras/casa-campestre-ventaneria-interior.webp" width="1080" height="616" loading="lazy" alt="Ventanería corrida en aluminio con vista panorámica desde el interior"></div>
+     <div class="ph" data-full="/img/obras/casa-campestre-baranda-vidrio.webp"><img src="/img/obras/casa-campestre-baranda-vidrio.webp" width="1080" height="616" loading="lazy" alt="Baranda en vidrio y ventanas en aluminio en la fachada"></div>
+     <div class="ph" data-full="/img/obras/casa-campestre-equipo-instalando.webp"><img src="/img/obras/casa-campestre-equipo-instalando.webp" width="1080" height="616" loading="lazy" alt="Equipo Multiconfort instalando la baranda en vidrio"></div>
+    </div>
+    <div class="proj-txt"><h3>Casa campestre · transformación completa</h3><p>Ventanería en aluminio Línea Superior ALUMINA, cerramiento de terraza y baranda en vidrio, instalados por nuestro equipo Multiconfort.</p></div>
+   </div>
+   <div>
+    <div class="phone"><video id="vid" muted loop playsinline controls preload="none" poster="/video/poster-antes-despues.webp"><source src="/video/antes-despues-casa-campestre.mp4" type="video/mp4"></video></div>
+    <p class="vcap">Video del proyecto: empezamos aquí… así quedó.</p>
+   </div>
   </div>
  </div>
 </section>
@@ -264,11 +305,15 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
  </div>
 </footer>
 
+<div class="lb" id="lb" onclick="this.classList.remove('on')"><img alt=""></div>
+
 <a class="wa-float" href="https://wa.me/573153543454?text=Hola%20La%20Ventaner%C3%ADa%2C%20quiero%20cotizar." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.2.6 4.4 1.7 6.3L3.2 28.8l7-1.8c1.8 1 3.9 1.5 5.9 1.5 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4a10.5 10.5 0 01-1.6-5.5C5.3 9.9 10.1 5.2 16 5.2s10.6 4.7 10.6 10.6S21.9 26.2 16 26.2zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.9-1.7-2.2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
 
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
 document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+document.querySelectorAll('.ph').forEach(p=>p.addEventListener('click',()=>{const lb=document.getElementById('lb');lb.querySelector('img').src=p.dataset.full;lb.querySelector('img').alt=p.querySelector('img').alt;lb.classList.add('on')}));
+(function(){var v=document.getElementById('vid');if(!('IntersectionObserver' in window))return;new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){v.play().catch(function(){})}else{v.pause()}})},{threshold:.5}).observe(v)})();
 function enviar(e,canal){
  e.preventDefault();
  var f=document.getElementById('f');

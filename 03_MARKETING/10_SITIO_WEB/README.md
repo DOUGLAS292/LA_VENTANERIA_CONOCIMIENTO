@@ -26,6 +26,11 @@ Reemplaza el WordPress del hosting Latinoamérica Hosting (tema Windazo, WordPre
 | Dirección vieja "CL. 20 #8a-25 Cali" | NO usada: se puso la actual Cra 2A #44-42, Manzanares |
 | PBX 602 3744988 | NO usado: confirmar si sigue activo |
 
+## Fotos y video de obras (2026-12-10)
+- Fuente: `Marketing/001-laventaneria-antes-despues-redes.mp4` de la carpeta de la empresa (casa campestre, Línea Superior ALUMINA). Se usa el video comprimido (2,6 MB, sin audio) y 5 fotos tomadas de él (antes, después, interior, baranda, equipo instalando).
+- Descartadas: fotos de Producción y Bodega (eran una cotización de un proveedor y un documento de identidad, con datos personales).
+- No se pudieron leer: las fotos y catálogos de `Archivo historico/…/MARKETING TU VENTANA` (catálogos 2023, Bosque Encantado Palmira 2019). Windows reporta tamaños imposibles (~26 GB cada una), como si fueran archivos de la nube sin descargar o dañados. Los catálogos PDF también están en el Drive del catálogo (cuenta infolaventaneria).
+
 ## Pendiente de confirmar con Douglas
 - Si el PBX 602 3744988 y el horario siguen vigentes.
 - Fotos reales de obras propias (el sitio viejo no tenía galería de proyectos) y referencias de constructoras que se puedan publicar.
