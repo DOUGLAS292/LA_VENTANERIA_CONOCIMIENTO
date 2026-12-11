@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://laventaneria.co/img/og-laventaneria.jpg">
 <meta property="og:site_name" content="LaVentanería">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"La Ventanería Ingeniería y Diseño S.A.S.","alternateName":"Multiconfort","url":"https://laventaneria.co","telephone":"+57 315 354 3454","email":"laventaneria@laventaneria.co","address":{"@type":"PostalAddress","streetAddress":"Cra 2A #44-42, Barrio Manzanares","addressLocality":"Cali","addressRegion":"Valle del Cauca","addressCountry":"CO"},"logo":"https://laventaneria.co/img/icono-180.png","openingHours":"Mo-Fr 08:00-17:00","sameAs":["https://www.facebook.com/laventaneria.co/","https://www.instagram.com/laventaneriacolombia/","https://www.linkedin.com/company/laventaneria/","https://www.youtube.com/@LaVentaneria-iz8xv","https://twitter.com/ventaneria_la"]}
 </script>
@@ -144,6 +144,72 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
  .hdr-cta{display:none}
 }
 @media (max-width:560px){.g3,.g4,.row{grid-template-columns:1fr}section{padding:60px 0}}
+
+/* ===== Rediseño v2: ingeniería ===== */
+:root{--grid:rgba(255,255,255,.06);--lineas:rgba(4,37,58,.08)}
+body{font-family:Outfit,Gilroy,Inter,system-ui,sans-serif;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1200px}
+header{background:rgba(4,37,58,.96);border-bottom:1px solid rgba(255,255,255,.08)}
+header .logo{background:#fff;padding:6px 12px;border-radius:6px}
+.logo img{height:36px}
+nav a{font-size:.88rem;letter-spacing:.2px}
+.btn{border-radius:4px;letter-spacing:.2px;box-shadow:0 8px 20px rgba(255,127,0,.28)}
+.btn.sec{box-shadow:none}
+.hero{background:linear-gradient(105deg,rgba(4,37,58,.97) 0%,rgba(4,37,58,.9) 48%,rgba(4,37,58,.35) 100%),url(/img/obras/interior-ventanal-piscina.webp) center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(90deg,#000 30%,transparent 90%);-webkit-mask-image:linear-gradient(90deg,#000 30%,transparent 90%);pointer-events:none}
+.hero .wrap{position:relative;padding-top:96px;padding-bottom:110px;grid-template-columns:1.15fr .85fr}
+.hero h1{font-size:clamp(2.2rem,4.8vw,3.6rem);letter-spacing:-.02em;line-height:1.06;font-weight:800}
+.hero p{font-weight:300;font-size:1.15rem}
+.kicker{display:inline-flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:28px;height:2px;background:currentColor}
+.spec{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:26px 26px 12px;backdrop-filter:blur(8px);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.spec h3{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--amarillo);font-weight:600;margin-bottom:6px}
+.spec ul{list-style:none}
+.spec li{display:flex;gap:14px;padding:14px 0;border-top:1px solid rgba(255,255,255,.12);align-items:flex-start}
+.spec li:first-child{border-top:0}
+.spec li b{display:block;font-weight:600;font-size:1rem}
+.spec li small{display:block;color:#bcd0dc;font-weight:300;font-size:.86rem;line-height:1.4;margin-top:2px}
+.spec li i{flex:none;width:34px;height:34px;border-radius:6px;background:rgba(255,127,0,.18);display:grid;place-items:center;font-style:normal;color:var(--naranja);font-weight:800;font-size:.85rem}
+.strip{background:var(--naranja);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-top:18px;padding-bottom:18px}
+.strip .wrap>div{font-weight:600;font-size:.95rem;line-height:1.25;display:flex;align-items:center;gap:10px}
+.strip .wrap>div::before{content:"";width:8px;height:8px;background:#fff;transform:rotate(45deg);flex:none}
+section{padding:96px 0}
+.sec-title{text-align:left;margin:0 0 52px;max-width:760px}
+.sec-title h2{font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.015em;font-weight:700}
+.sec-title p{font-size:1.05rem;max-width:640px}
+.card{border-radius:6px;border:1px solid var(--lineas);border-top:3px solid var(--azul);padding:30px 28px;position:relative;background:#fff}
+.card:hover{border-top-color:var(--naranja)}
+.card .ico{border-radius:6px;background:var(--azul)}
+.card .ico svg{stroke:#fff}
+.card h3{font-weight:600;font-size:1.2rem}
+.ph,.phone,.rev,.step,.chip,form,.map,.seg{border-radius:6px}
+.phone{border-radius:26px}
+.eng{background:var(--azul);color:#fff;position:relative;overflow:hidden}
+.eng::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:48px 48px;pointer-events:none}
+.eng .wrap{position:relative}
+.eng .sec-title h2{color:#fff}.eng .sec-title p{color:#cfe0ea}
+.eng-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:start}
+.eng-list{list-style:none;columns:2;column-gap:32px}
+.eng-list li{break-inside:avoid;display:flex;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:.97rem;color:#e6eef3}
+.eng-list li::before{content:"";flex:none;width:8px;height:8px;margin-top:8px;background:var(--naranja);transform:rotate(45deg)}
+.attrs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.attr{border:1px solid rgba(255,255,255,.16);border-radius:6px;padding:20px;background:rgba(255,255,255,.04)}
+.attr b{display:block;color:var(--amarillo);font-size:1.02rem;font-weight:600}
+.attr span{display:block;color:#bcd0dc;font-size:.88rem;margin-top:6px;font-weight:300;line-height:1.45}
+.steps{grid-template-columns:repeat(3,1fr)}
+.step{border-top:0;border-left:4px solid var(--naranja);box-shadow:0 6px 22px rgba(4,37,58,.07)}
+.step::before{font-size:2.4rem;color:rgba(4,37,58,.07)}
+.step h3{font-weight:600}
+.chip{border-radius:6px}
+.cta-band{background:linear-gradient(100deg,var(--azul),var(--azul2));color:#fff;padding:56px 0}
+.cta-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cta-band h2{font-size:clamp(1.5rem,3vw,2.2rem);font-weight:700;max-width:640px;line-height:1.15}
+.cta-band p{color:#cfe0ea;margin-top:8px;font-weight:300}
+.seg{min-height:220px;border-left:4px solid var(--naranja)}
+footer{background:#021a29}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr!important}.eng-grid{grid-template-columns:1fr}.strip .wrap{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.hero .wrap{padding-top:64px;padding-bottom:72px}.spec{margin-top:8px}.hero-art{display:none}}
+@media (max-width:560px){.eng-list{columns:1}.steps{grid-template-columns:1fr}.attrs{grid-template-columns:1fr}section{padding:64px 0}}
 </style>
 </head>
 <body>
@@ -155,7 +221,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   <nav id="nav"><ul>
    <li><a href="#soluciones">Soluciones</a></li>
    <li><a href="#proyectos">Proyectos</a></li>
-   <li><a href="#multiconfort">Multiconfort</a></li>
+   <li><a href="#ingenieria">Ingeniería</a></li>
    <li><a href="#proceso">Cómo trabajamos</a></li>
    <li><a href="#opiniones">Opiniones</a></li>
    <li><a href="/LaVentaneria-Portafolio-2026.pdf" target="_blank" rel="noopener">Catálogo</a></li>
@@ -178,9 +244,16 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
     <a class="btn sec" href="/LaVentaneria-Portafolio-2026.pdf" target="_blank" rel="noopener">Ver catálogo</a>
    </div>
   </div>
-  <div class="hero-art"><img src="/img/ventana-proyectante.webp" width="380" height="473" alt="Ventana proyectante en aluminio y vidrio"></div>
+  <div class="spec"><h3>Respaldo técnico</h3><ul>
+    <li><i>01</i><div><b>Memorias de cálculo NSR-10 y ASTM E1300</b><small>Cada proyecto se calcula antes de fabricarse.</small></div></li>
+    <li><i>02</i><div><b>Planta propia en Cali</b><small>Plan de corte optimizado y trazabilidad por pieza.</small></div></li>
+    <li><i>03</i><div><b>Cuadrillas propias de instalación</b><small>Supervisión técnica de montaje en obra.</small></div></li>
+    <li><i>04</i><div><b>Garantía escrita y posventa</b><small>Respaldo después de la entrega.</small></div></li>
+   </ul></div>
  </div>
 </section>
+
+<div class="strip"><div class="wrap"><div>Fabricación propia en Cali</div><div>Cálculo estructural NSR-10</div><div>Instalación con equipo propio</div><div>Cotización técnica en 5 días hábiles</div></div></div>
 
 <section id="soluciones">
  <div class="wrap">
@@ -234,6 +307,32 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
  </div>
 </section>
 
+<section id="ingenieria" class="eng">
+ <div class="wrap">
+  <div class="sec-title"><div class="kicker" style="color:var(--amarillo)">Ingeniería y diseño</div><h2>Cada proyecto se calcula antes de fabricarse</h2><p>La ventanería se decide en el plano, no en la obra. Trabajamos con arquitectos, constructoras y desarrolladores desde la etapa de diseño.</p></div>
+  <div class="eng-grid">
+   <ul class="eng-list">
+    <li>Memorias de cálculo NSR-10 y ASTM E1300</li>
+    <li>Revisión de memorias de cálculo de terceros</li>
+    <li>Ingeniería conceptual, básica y de detalle</li>
+    <li>Especificaciones para proyectos especiales</li>
+    <li>Planos de detalle, de taller y de montaje</li>
+    <li>Diseño de sistemas de cerramiento arquitectónico</li>
+    <li>Presupuestos para proyectos especiales</li>
+    <li>Supervisión técnica de montaje</li>
+    <li>Plan de corte optimizado y trazabilidad por pieza</li>
+    <li>Asesoría en cerramientos desde el diseño</li>
+   </ul>
+   <div class="attrs">
+    <div class="attr"><b>Estanqueidad</b><span>Perfiles y pendientes que evacúan el agua y resisten la presión del viento.</span></div>
+    <div class="attr"><b>Hermeticidad</b><span>Sellos perimetrales en EPDM resistentes a la intemperie.</span></div>
+    <div class="attr"><b>Resistencia estructural</b><span>Inercias verificadas contra los parámetros de la norma.</span></div>
+    <div class="attr"><b>Flexibilidad</b><span>Sistemas combinables para modelos a la medida del proyecto.</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
 <section id="multiconfort" class="mc">
  <div class="wrap">
   <div class="sec-title"><div class="kicker">Concepto Multiconfort</div><h2>No vendemos solo ventanas: diseñamos bienestar</h2><p>Multiconfort es nuestra forma de pensar cada proyecto. Más allá de cerrar un vano, evaluamos cómo la solución vidriada contribuye a vivir y trabajar mejor.</p></div>
@@ -249,14 +348,19 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 <section id="proceso" class="bg-gris">
  <div class="wrap">
   <div class="sec-title"><div class="kicker">Por qué La Ventanería</div><h2>Ingeniería antes de fabricar</h2><p>Somos una empresa que ofrece soluciones arquitectónicas en aluminio y vidrio, enfocada en la asesoría personalizada. Nuestro diferencial es el criterio técnico detrás de cada sistema.</p></div>
-  <div class="grid g4 steps">
-   <div class="step"><h3>Levantamiento</h3><p>Visitamos la obra, tomamos medidas y entendemos qué necesita: uso, estética y presupuesto.</p></div>
-   <div class="step"><h3>Selección técnica</h3><p>Calculamos la presión de viento con la NSR-10 según ciudad y altura, y elegimos la serie y los componentes que resisten.</p></div>
-   <div class="step"><h3>Fabricación controlada</h3><p>Fabricamos en nuestro taller en Cali con control técnico de cada pieza antes de salir a obra.</p></div>
-   <div class="step"><h3>Instalación y cierre</h3><p>Instalamos y verificamos el sistema terminado: operación, sellos y acabados.</p></div>
+  <div class="grid steps">
+   <div class="step"><h3>Visita y levantamiento</h3><p>Revisamos planos u obra y entendemos el alcance, el uso y el presupuesto.</p></div>
+   <div class="step"><h3>Ingeniería</h3><p>Selección de sistema, cálculo según NSR-10 y detalle constructivo.</p></div>
+   <div class="step"><h3>Propuesta</h3><p>Cotización técnica y económica en 5 días hábiles.</p></div>
+   <div class="step"><h3>Fabricación</h3><p>Producción en nuestra planta de Cali con control por pieza.</p></div>
+   <div class="step"><h3>Instalación</h3><p>Montaje con cuadrillas propias y supervisión técnica.</p></div>
+   <div class="step"><h3>Entrega y garantía</h3><p>Acta de entrega, manual de uso y posventa con garantía escrita.</p></div>
+  </div>
   </div>
  </div>
 </section>
+
+<div class="cta-band"><div class="wrap"><div><h2>¿Tiene planos o un proyecto en mente?</h2><p>Envíelos por WhatsApp y le respondemos con una propuesta técnica y económica.</p></div><a class="btn" href="https://wa.me/573153543454?text=Hola%20La%20Ventaner%C3%ADa%2C%20quiero%20cotizar%20un%20proyecto." target="_blank" rel="noopener">Cotizar por WhatsApp</a></div></div>
 
 <section id="clientes">
  <div class="wrap">

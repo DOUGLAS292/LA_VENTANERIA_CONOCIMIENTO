@@ -47,3 +47,9 @@ Todo contenido del sitio sale de `D:\01 EMPRESAS\LA VENTANERIA - MULTICONFORT\CO
 - Video institucional (LaVentaneria-Video-Corporativo.mp4, 02_MARKETING/03_VIDEOS) en sección "Conózcanos"; el uniforme naranja muestra el logo actual LaVentanería.
 - Catálogo: Portafolio corporativo 2026 (PDF) enlazado desde menú, hero y pie; reemplaza el enlace a la carpeta de Drive.
 - Auditoría de marca anterior: se retiró la foto con parche ilegible en el uniforme; PDF, video y fotos revisados sin marca anterior visible.
+
+## Rediseño v2 y landing de Google Ads (2026-12-11)
+- Sitio principal rediseñado con línea de ingeniería: tipografía Outfit, cuadrícula técnica, panel de respaldo técnico (NSR-10, ASTM E1300, planta y cuadrillas propias), sección Ingeniería, proceso en 6 pasos y banda de cotización. Contenido tomado del Portafolio 2026.
+- Landing para campañas: `/ventanas-aluminio-vidrio-cali` (base: landing-la-ventaneria.zip). Titular "Ventanas y fachadas en aluminio y vidrio en Cali", selector que abre WhatsApp con mensaje armado, galería de obras, noindex.
+- Etiquetas: variables GA4_ID, ADS_ID, ADS_LABEL_WA, ADS_LABEL_TEL al inicio del HTML de la landing (vacías = no carga nada). Eventos: generate_lead (WhatsApp), click_to_call, view_catalog, scroll_50.
+- WhatsApp oficial: +57 315 354 3454 en todo el sitio.
