@@ -2,8 +2,8 @@
 
 Se pega completo como prompt de la tarea programada "Repaso VidrIA - asesor de
 cotizaciones WhatsApp (cada hora 8:30 a 5:30 p. m.)" en el computador GERENCIA.
-Reemplaza el prompt anterior. Antes de pegarlo, completar los dos datos marcados
-con `<<COMPLETAR>>` (no inventar: si falta uno, el repaso lo deja en la Bandeja).
+Reemplaza el prompt anterior. Antes de pegarlo, completar el dato marcado
+con `<<COMPLETAR>>` (el número de Douglas ya está puesto).
 
 ---
 
@@ -45,7 +45,7 @@ permisos por tu cuenta.
 ## 4. Dudas → aviso corto a Douglas, en cada repaso
 Al terminar el recorrido, si quedaron dudas abiertas en la Bandeja (nuevas o
 viejas sin responder):
-- Envía UN solo WhatsApp corto a Douglas (<<COMPLETAR: número de Douglas>>),
+- Envía UN solo WhatsApp corto a Douglas (+57 316 368 1716),
   por la misma pestaña de WhatsApp Web ya abierta, por ejemplo:
   "VidrIA: tienes N dudas en la Bandeja para poder responder a clientes.
   Revísalas cuando puedas."

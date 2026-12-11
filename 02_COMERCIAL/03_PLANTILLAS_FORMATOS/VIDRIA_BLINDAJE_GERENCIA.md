@@ -57,7 +57,7 @@ Mantener Chrome abierto y la pestaña de WhatsApp Web ya iniciada (sin minimizar
 ## D. Prompt de la tarea
 
 En la tarea programada del repaso, reemplazar el prompt por el de
-`VIDRIA_REPASO_PROMPT_BLINDADO.md` (completando número de Douglas y datos de Licify).
+`VIDRIA_REPASO_PROMPT_BLINDADO.md` (completando los datos de Licify).
 
 ## E. Verificación (una corrida manual)
 
