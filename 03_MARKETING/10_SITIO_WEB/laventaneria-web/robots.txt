@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://laventaneria.co/sitemap.xml
