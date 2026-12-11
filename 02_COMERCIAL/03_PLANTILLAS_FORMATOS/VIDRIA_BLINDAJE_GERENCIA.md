@@ -45,19 +45,19 @@ Archivo `C:\Users\usuario\.claude\settings.json` — agregar dentro de
 }
 ```
 
-(Ajuste la ruta de la carpeta de VidrIA y agregue la de los archivos de Licify.)
+(Ajuste la ruta de la carpeta de VidrIA y agregue la carpeta de archivos de Licify.)
 `mcp__claude-in-chrome` autoriza todas las herramientas de la extensión de Chrome.
 
 ## C. Permisos en la extensión de Chrome
 
 En Chrome → extensión Claude → configuración de sitios: dejar **permitidos
-siempre** `web.whatsapp.com` (WhatsApp Business / Web) y el dominio de Licify.
+siempre** `web.whatsapp.com` (WhatsApp Business / Web) y `app.licify.app` (Licify).
 Mantener Chrome abierto y la pestaña de WhatsApp Web ya iniciada (sin minimizar).
 
 ## D. Prompt de la tarea
 
 En la tarea programada del repaso, reemplazar el prompt por el de
-`VIDRIA_REPASO_PROMPT_BLINDADO.md` (completando los datos de Licify).
+`VIDRIA_REPASO_PROMPT_BLINDADO.md` (completando la carpeta de archivos de Licify).
 
 ## E. Verificación (una corrida manual)
 
